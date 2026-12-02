@@ -167,6 +167,7 @@ If you're new to Stellar start here 👇
 
 - [Galactic Vision](http://galactic.vision) - A 3D network and quorum explorer. 
 
+- [ReserveWatch](https://thereservewatch.com/ledger/stellar) - Independent, read-only monitor of on-ledger data for tokenized-commodity issuers: supply, holders, liquidity, and peg versus spot. Free, no account required. Does not verify vaults, reserves, or audits.
 
 ## Developer Resources 
 
