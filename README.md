@@ -346,6 +346,8 @@ The Stellar Consensus Protocol (SCP) provides a way to reach consensus without r
 
 - [Skyhitz](https://skyhitz.io/) - Skyhitz is a beats market for music creators built on Stellar. 
 
+- [Xebra](https://xebra.exchange) - Open-source bridge for native USDC between Stellar and other chains over Circle's CCTP. No wrapped tokens, no custody.
+
 ## Stellar Asset Issuers (Anchors)
 
 - [AnchorUSD](https://www.anchorusd.com/) - Redeemable and stable cryptocurrency anchored 1-for-1 to the US dollar. All deposits are secured in US-domiciled bank accounts.
