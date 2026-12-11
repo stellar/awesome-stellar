@@ -377,6 +377,8 @@ The Stellar Consensus Protocol (SCP) provides a way to reach consensus without r
 
 - [Tangem](https://tangem.com/) - An NFC card wallet that supports Stellar assets.
 
+- [Gem Wallet](https://gemwallet.com/) - Gem Wallet is an [open source](https://github.com/gemwalletcom/wallet), non-custodial mobile wallet for iOS and Android that holds XLM and Stellar assets such as USDC.
+
 ## Use the Stellar Decentralized Exchange 
 
 - User Interfaces for the DEX 
