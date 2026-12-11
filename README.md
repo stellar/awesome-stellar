@@ -377,6 +377,8 @@ The Stellar Consensus Protocol (SCP) provides a way to reach consensus without r
 
 - [Tangem](https://tangem.com/) - An NFC card wallet that supports Stellar assets.
 
+- [XORA](https://xora.finance/x?asset=xlm) - Custodial multi-asset crypto account supporting native Stellar (XLM) deposits, direct on-chain withdrawals, and instant cross-asset swaps.
+
 ## Use the Stellar Decentralized Exchange 
 
 - User Interfaces for the DEX 
