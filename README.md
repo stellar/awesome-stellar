@@ -163,6 +163,8 @@ If you're new to Stellar start here 👇
 
 - [Lumenscan](https://lumenscan.io/) - Block explorer and analytics platform for the Stellar network. 
 
+- [Stellar liquidity checker](https://onchainbureau.com/academy/liquidity-check) - Compare spreads, order book depth and estimated fills at different trade sizes on three Stellar DEX pairs.
+
 - [Stellarbeat](https://stellarbeat.io/) - Information about nodes and validators on the network - includes a quorum monitor. 
 
 - [Galactic Vision](http://galactic.vision) - A 3D network and quorum explorer. 
